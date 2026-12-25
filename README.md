@@ -1,4 +1,4 @@
-# CodeQuacken | Personal Projects
+# Oddkin Studios | Personal Projects
 
 Welcome to my collection of personal projects!
 
@@ -109,8 +109,10 @@ Not every experiment will work the first time, and that's part of the process.
 
 ---
 
-## Why CodeQuacken?
+## Why Oddkin Studios?
 
-Because learning should be enjoyable, experimentation should be encouraged, and there's nothing wrong with having a little fun while building something useful.
+Because different ways of thinking inspire new ideas. Learning should be enjoyable, experimentation should be encouraged, and there is room for curiosity and creativity in building something useful.
 
-**Stay curious. Keep building. Quack responsibly. 🦆**
+**Wander beyond the ordinary.**
+
+*Oddkin Studios — Different minds. Different worlds.*
